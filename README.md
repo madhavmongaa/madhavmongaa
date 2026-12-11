@@ -1,4 +1,4 @@
-# Hi, I'm Madhav Monga 👋
+# Hi, I'm Madhav 
 
 **AI & Full-Stack Builder** crafting end-to-end web apps, AI-powered creative pipelines, and developer tools.
 

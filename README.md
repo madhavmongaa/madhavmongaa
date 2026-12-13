@@ -16,6 +16,7 @@
 | **[BeatCut](https://github.com/madhavmongaa/beatcut)** · [Live](https://madhavmongaa.github.io/beatcut/) | Beat-synced video editor that cuts clips to an audio track via a local CLI and web UI | Python, librosa, FFmpeg |
 | **[Campus Copilot](https://github.com/madhavmongaa/campus_copilot)** | Android study & campus companion with retrieve-then-answer Q&A, time-blocked study plans, and quizzes | Kotlin, Jetpack Compose, Material 3 |
 | **[3D Portfolio](https://github.com/madhavmongaa/Portfolio)** · [Live](https://madhavmongaa.github.io/Portfolio/) | Interactive night-time driving map in a Porsche 911 where each stop is a project, plus a fast list view | Three.js, Vite, JavaScript |
+| **[MANIFEST](https://github.com/madhavmongaa/manifest-pitch)** · [Builds](https://github.com/madhavmongaa/manifest-releases/releases/latest) | Open-world crime game prototype — interactive story pitch, teaser trailer, and playable Windows builds | Unity 6, C#, HTML/CSS |
 
 ---
 

@@ -5,7 +5,7 @@
 - **Open to:** Software Engineering / AI internships & freelance MVPs (web apps, AI integrations, automation tools)
 - **Portfolio:** [madhavmongaa.github.io/Portfolio](https://madhavmongaa.github.io/Portfolio/)
 - **Location:** Gurugram (Delhi NCR), India · Remote
-- **Contact:** [madhavmongaa@gmail.com](mailto:madhavmongaa@gmail.com) · [LinkedIn](https://www.linkedin.com/in/madhav-monga-681558406/)
+- **Contact:** [madhavmongaa@gmail.com](mailto:madhavmongaa@gmail.com) · [LinkedIn](https://www.linkedin.com/in/madhavmongaa)
 
 ---
 
@@ -35,4 +35,4 @@
 ### Work With Me
 
 Building a product MVP, an AI-powered feature, or a custom web app — or hiring for a software / AI internship?
-Reach out at **[madhavmongaa@gmail.com](mailto:madhavmongaa@gmail.com)** or on **[LinkedIn](https://www.linkedin.com/in/madhav-monga-681558406/)**.
+Reach out at **[madhavmongaa@gmail.com](mailto:madhavmongaa@gmail.com)** or on **[LinkedIn](https://www.linkedin.com/in/madhavmongaa)**.

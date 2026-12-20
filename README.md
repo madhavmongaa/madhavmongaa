@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | **[3d-absurd-reels](https://github.com/madhavmongaa/3d-absurd-reels)** | Claude Code skill that turns a single prompt into a finished 9:16 animated 3D short with offline TTS, synthesized SFX & frame-by-frame QA | TypeScript, Three.js, Remotion |
 | **[WasteWise](https://github.com/madhavmongaa/wastewise)** · [Live](https://wastewise-2.ai.studio) | Mobile-first AI waste-sorting app using Gemini structured outputs, bin maps & community leaderboards | React 19, TypeScript, Gemini API, Firebase |
-| **[BeatCut](https://github.com/madhavmongaa/beatcut)** · [Live](https://madhavmongaa.github.io/beatcut/) | Beat-synced video editor that cuts clips to an audio track via a local CLI and web UI | Python, librosa, FFmpeg |
+| **[BeatCut](https://github.com/madhavmongaa/beatcut)** · [Live](https://beatcut-seven.vercel.app) | Beat-synced video editor that cuts clips to an audio track via a local CLI and web UI | Python, librosa, FFmpeg |
 | **[Campus Copilot](https://github.com/madhavmongaa/campus-copilot)** | Android study & campus companion with retrieve-then-answer Q&A, time-blocked study plans & quizzes | Kotlin, Jetpack Compose, Material 3 |
 | **[3D Portfolio](https://github.com/madhavmongaa/Portfolio)** · [Live](https://madhavmongaa.github.io/Portfolio/) | Interactive night-time driving map in a Porsche 911 where each stop is a project, plus a fast list view | Three.js, Vite, JavaScript |
 | **[Angaar Pizza Menu](https://github.com/madhavmongaa/angaar-pizza-menu)** · [Live](https://madhavmongaa.github.io/angaar-pizza-menu/) | Bilingual (Hindi + English) QR table-ordering menu with custom pizza builder, live order board & Firestore backend | HTML, JS, Firebase, Firestore |
